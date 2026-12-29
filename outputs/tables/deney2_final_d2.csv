@@ -1,0 +1,2 @@
+name,mae,mse,rmse,r2,train_seconds,n_train,n_features,cv_mae_mean,cv_mae_std,steps
+Deney II (nihai),210.94745070315085,70139.4086842314,264.8384577138135,0.3644169835847423,193.35624265670776,160229,43,215.40232973348424,0.7005622190421047,encode_opening+encode+impute+outliers+scale+select_corr

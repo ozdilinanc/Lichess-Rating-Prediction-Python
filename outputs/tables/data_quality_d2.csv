@@ -1,0 +1,7 @@
+Özellik,Ön işleme öncesi,Ön işleme sonrası,Hangi yöntem
+Satır sayısı (eğitim+test),200000.0,200000.0,satır silinmedi; oyuncu bazlı ayrım korundu
+Model girdi sütunu,32.0,43.0,"one-hot (+), eksiklik göstergesi (+2), korelasyon filtresi (-), açılış hedef kodlaması (eco -> eco_rating)"
+Eksik değer (sürekli sütunlar),112960.0,0.0,medyan doldurma (eğitim medyanı) + eksiklik göstergesi
+IQR aykırı değer (sürekli sütunlar),216755.0,131476.0,"IQR 1,5 kırpma, sınırlar eğitimden. Sonra: kırpılan sütunlarda 0; kalan sayı IQR = 0 olduğu için bilerek kırpılmayan loss_end ve time_pressure_share'den"
+Tekrarlanan kayıt,0.0,0.0,"(oyun, oyuncu) tekrarı yok; sonra: aynı değerlere düşen satırlar"
+"Dosya boyutu (MB, parquet)",24.64,21.04,sütun değişimi ve ölçekleme
